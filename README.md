@@ -1,7 +1,7 @@
 # Kelp Forest GIS Analysis
 Final project for ENVR3300 Fall 2026
 
-On the California Coast, environmental disaster has been unfolding ever since sea star wasting disease set in. June 2013 marked the first observed sighting of sea star wasting disease, and since then 90% of sunflower sea stars have been wiped out. This is significant, as sunflower sea stars were the main predators for the herbivorous purple sea urchins. Since purple sea urchins were going unregulated, they have been eating away at kelp forests ravenously. This resulted in sea urchin barrens lining the rocky floors where kelp forests once rooted themselves, destroying these key ecosystems. In this analysis, I use ArcGIS Portal data to examine the relationships between the following:
+On the California Coast, environmental disaster has been unfolding ever since sea star wasting disease set in. June 2013 marked the first observed sighting of sea star wasting disease. Since then, 90% of sunflower sea stars have been wiped out. This is significant, as sunflower sea stars were the main predators for the herbivorous purple sea urchins. Since purple sea urchins were going unregulated, they have been eating away at kelp forests ravenously. This resulted in sea urchin barrens lining the rocky floors where kelp forests once rooted themselves, destroying these key ecosystems. In this analysis, I use ArcGIS Portal data to examine the relationships between the following to connect the impact of sea star wasting disease and environmental consequences:
 
 1. Purple urchin density and kelp forest cover
 2. Sunflower sea star observations and purple urchin density
